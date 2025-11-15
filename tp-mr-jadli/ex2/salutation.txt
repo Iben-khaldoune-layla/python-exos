@@ -1,0 +1,7 @@
+Bonjour Alex,
+
+Nous sommes le 15 Novembre 2025.
+Bienvenue sur notre service.
+
+Cordialement,
+L'équipe {{team_name}}

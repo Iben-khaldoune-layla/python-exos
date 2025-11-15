@@ -1,0 +1,4 @@
+Emails pour le domaine : yahoo.fr
+------------------------------
+bob@yahoo.fr
+test@yahoo.fr

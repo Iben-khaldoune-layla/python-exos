@@ -1,0 +1,3 @@
+Ceci est le second document.
+Il parle aussi de Python, et de langage.
+Le mot "document" apparaît ici.

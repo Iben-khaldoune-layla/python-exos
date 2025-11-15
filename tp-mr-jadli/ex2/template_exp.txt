@@ -1,0 +1,7 @@
+Bonjour {{username}},
+
+Nous sommes le {{date}}.
+Bienvenue sur notre service.
+
+Cordialement,
+L'équipe {{team_name}}

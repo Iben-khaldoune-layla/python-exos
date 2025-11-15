@@ -1,0 +1,5 @@
+Emails pour le domaine : gmail.com
+------------------------------
+alice@gmail.com
+charlie@gmail.com
+final@gmail.com

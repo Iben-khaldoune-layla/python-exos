@@ -1,0 +1,3 @@
+le nbr de mots : 18
+les top 5 mots : ['un', 'test', 'est', 'génial', 'bonjour']
+le texte netoyee : bonjour le monde ceci est un test un test oui un test python est génial génial nestce pas

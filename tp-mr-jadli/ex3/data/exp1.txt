@@ -1,0 +1,3 @@
+Ceci est le premier document.
+Il parle de Python.
+Python est un langage simple.

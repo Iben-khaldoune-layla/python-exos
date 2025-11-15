@@ -1,0 +1,9 @@
+Liste des participants :
+alice@gmail.com
+bob@yahoo.fr
+invalid-email@
+charlie@gmail.com
+david@hotmail.com
+test@yahoo.fr
+erreur@domaine...com
+final@gmail.com
